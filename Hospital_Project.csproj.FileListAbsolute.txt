@@ -1,0 +1,17 @@
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\bin\Debug\Hospital_Project.exe.config
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\bin\Debug\Hospital_Project.exe
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\bin\Debug\Hospital_Project.pdb
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\bin\Debug\Guna.UI2.dll
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.csproj.AssemblyReference.cache
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.Doctor.resources
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.Form1.resources
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.Home.resources
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.Nurses.resources
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.pationcsForm.resources
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.Properties.Resources.resources
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.csproj.GenerateResource.cache
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.csproj.CoreCompileInputs.cache
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital.B6C651CF.Up2Date
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.exe
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.pdb
+C:\Users\moham\source\repos\Hospital_Project\Hospital_Project\obj\Debug\Hospital_Project.exe.config
